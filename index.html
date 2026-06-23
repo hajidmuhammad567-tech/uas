@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembahasan Psikologi dalam Hadits Nabi</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            background-color: #f4f6f9;
+        }
+        header {
+            background-color: #1a237e;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+        .logo {
+            font-weight: bold;
+            font-size: 1.1rem;
+            letter-spacing: 0.5px;
+        }
+        nav {
+            display: flex;
+            gap: 10px;
+        }
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropbtn, .nav-single {
+            background-color: #283593;
+            color: white;
+            padding: 10px 14px;
+            font-size: 13px;
+            font-weight: 500;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+        .dropbtn:hover, .nav-single:hover {
+            background-color: #3f51b5;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: white;
+            min-width: 280px;
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.15);
+            z-index: 1;
+            border-radius: 4px;
+            overflow: hidden;
+            right: 0;
+        }
+        .dropdown-content a {
+            color: #333;
+            padding: 10px 14px;
+            text-decoration: none;
+            display: block;
+            font-size: 13px;
+            border-bottom: 1px solid #f0f0f0;
+            text-align: left;
+        }
+        .dropdown-content a:hover {
+            background-color: #f5f5f5;
+            color: #1a237e;
+        }
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        iframe {
+            flex-grow: 1;
+            border: none;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Psikologi Hadits Hub</div>
+    <nav>
+        <a href="cover.html" target="contentFrame" class="nav-single">Homepage (Cover)</a>
+        
+        <!-- Dropdown BAB 1 -->
+        <div class="dropdown">
+            <button class="dropbtn">BAB 1 ▾</button>
+            <div class="dropdown-content">
+                <a href="bab1.html#bagian-a" target="contentFrame">A. Motivasi & Pengendalian Niat</a>
+                <a href="bab1.html#bagian-b" target="contentFrame">B. Resiliensi & Manajemen Stres</a>
+                <a href="bab1.html#bagian-c" target="contentFrame">C. Kesehatan Mental</a>
+                <a href="bab1.html#bagian-d" target="contentFrame">D. Kecerdasan Emosional</a>
+            </div>
+        </div>
+
+        <!-- Dropdown BAB 2 -->
+        <div class="dropdown">
+            <button class="dropbtn">BAB 2 ▾</button>
+            <div class="dropdown-content">
+                <a href="bab2.html#bagian-a" target="contentFrame">A. Growth Mindset & Tawakal</a>
+                <a href="bab2.html#bagian-b" target="contentFrame">B. Terapi Kebahagiaan: Bersyukur</a>
+                <a href="bab2.html#bagian-c" target="contentFrame">C. Mengatasi Quarter Life Crisis</a>
+                <a href="bab2.html#bagian-d" target="contentFrame">D. Refleksi Diri: Muhasabah</a>
+            </div>
+        </div>
+
+        <!-- Dropdown BAB 3 -->
+        <div class="dropdown">
+            <button class="dropbtn">BAB 3 ▾</button>
+            <div class="dropdown-content">
+                <a href="bab3.html#bagian-a" target="contentFrame">A. Membangun Kepribadian Mulia</a>
+                <a href="bab3.html#bagian-b" target="contentFrame">B. Konsep Harga Diri (Self-Worth)</a>
+                <a href="bab3.html#bagian-c" target="contentFrame">C. Psikologi Sosial & Pergaulan</a>
+            </div>
+        </div>
+
+        <!-- Dropdown BAB 4 -->
+        <div class="dropdown">
+            <button class="dropbtn">BAB 4 ▾</button>
+            <div class="dropdown-content">
+                <a href="bab4.html#bagian-a" target="contentFrame">A. Pengendalian Diri & Regulasi Impuls</a>
+                <a href="bab4.html#bagian-b" target="contentFrame">B. Pembentukan Kebiasaan (Habit)</a>
+                <a href="bab4.html#bagian-c" target="contentFrame">C. Bahaya Overthinking</a>
+            </div>
+        </div>
+
+        <a href="daftar-pustaka.html" target="contentFrame" class="nav-single">Daftar Pustaka</a>
+        <a href="tentang-penulis.html" target="contentFrame" class="nav-single">Penulis</a>
+    </nav>
+</header>
+
+<iframe src="cover.html" name="contentFrame"></iframe>
+
+</body>
+</html>
